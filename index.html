@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f6f5ef">
+        <title>Greatest Common Divisor</title>
+        <link rel="stylesheet" href="index.css">
+        <script src="main.js" defer></script>
+    </head>
+    <body>
+        <main class="calculator">
+            <header class="page-header">
+                <p class="eyebrow">A little number theory</p>
+                <h1>Find the<br><span>greatest common divisor.</span></h1>
+                <p class="intro">Enter two whole numbers to find the biggest number that divides them both.</p>
+            </header>
+
+            <form class="gcd-form" id="gcd-form">
+                <div class="inputs">
+                    <label class="number-field">
+                        <span>First number</span>
+                        <input id="first-number" name="first-number" type="number" step="1" inputmode="numeric" placeholder="e.g. 48" required>
+                    </label>
+                    <span class="operator" aria-hidden="true">&</span>
+                    <label class="number-field">
+                        <span>Second number</span>
+                        <input id="second-number" name="second-number" type="number" step="1" inputmode="numeric" placeholder="e.g. 18" required>
+                    </label>
+                </div>
+
+                <button type="submit">Calculate GCD <span aria-hidden="true">&#8594;</span></button>
+                <p class="error-message" id="error-message" role="alert"></p>
+            </form>
+
+            <section class="answer" aria-labelledby="answer-label">
+                <p class="answer-label" id="answer-label">Your answer</p>
+                <output class="answer-value" id="answer" aria-live="polite">&#8212;</output>
+                <p class="answer-detail" id="answer-detail">The result will appear here.</p>
+            </section>
+
+            <footer class="page-footer">
+                <span class="footer-mark" aria-hidden="true">÷</span>
+                <p>Made for curious minds.</p>
+            </footer>
+        </main>
+    </body>
+</html>
